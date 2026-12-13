@@ -67,6 +67,22 @@ Critical Evaluation: The AI-generated YAML and code were reviewed to ensure conn
 | AI Service Image | https://hub.docker.com/r/husseindawod1/ai-service-image |
 
 ## YouTube Demo Link
+https://youtu.be/VG-Us3c_N0g
+
+## Screenshots of Overview Pages of different resources
+**AKS Cluster:**
+
+<img width="1687" height="479" alt="AKS_Overview" src="https://github.com/user-attachments/assets/f1b68052-94bc-480c-9b75-204c19ca1518" />
+
+
+**Azure Cosmos DB:**
+
+<img width="1528" height="472" alt="image" src="https://github.com/user-attachments/assets/44d9bc44-be52-44c0-b66c-8fd485c4f127" />
+
+**Azure Service Bus:**
+
+<img width="1901" height="887" alt="image" src="https://github.com/user-attachments/assets/426c2de9-6d1b-4881-af01-03205bd08867" />
+
 
 ## Troubleshooting
 1) I tried to setup the GitHub Actions CI/CD pipeline for order-service. However, the build job failed when it was trying to go through the Docker build, even though I configured the secrets values correctly. Below is a screenshot of the failure.
